@@ -21,7 +21,7 @@ A standard Linux or Mac OS X environment is assumed with:
     ruby (1.8 or 1.9)
     python 
 
-In addition, the following program from the Sleipnir library is required:
+In addition, the following program from the [Sleipnir](https://bitbucket.org/libsleipnir/sleipnir) library is required:
 
     KNNImputer 
 
