@@ -5,7 +5,7 @@ SPELL Data Processing
 
 SPELL is a query-driven search engine for large gene expression microarray compendia. Several types of data are required to setup an instance of SPELL. This website describes the tools that have been developed to assist in that process.
 
-Foremost amongst these is a script named pipeline for converting data from GEO into the PCL format. This script also supports the conversion of PCL files into DAB files using the Sleipnir tools Distancer and Dat2Dab, as described in further detail here.
+Foremost amongst these is a script named pipeline for converting data from GEO into the PCL format. This script also supports the conversion of PCL files into DAB files using the Sleipnir tools Distancer and Dat2Dab, as described in further detail [here](https://bitbucket.org/peak/spell-tools/wiki/From%20PCL%20to%20DAB).
 
 Additional scripts are provided for splitting up GSE and PCL files.
 
