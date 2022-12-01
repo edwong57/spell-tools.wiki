@@ -15,34 +15,34 @@ If the -o option is not specified, GSE record identifiers are written to stdout.
 
 Options:
 
-  -o FILE              :: file into which the selected GSE record identifiers are to be written
-  -h  | --help         :: this help
-  -k  | --keep         :: keep temporary files
-  -q  | --quiet        :: passed to wget
-  -nv | --no-verbose   :: passed to wget
-  -v  | --verbose      :: verbose mode
-  --include FILE       :: file of GSE record ids to include, one per line (lines beginning with # are ignored)
-  --exclude FILE       :: file of GSE record ids to exclude, one per line
-  --download DIRECTORY :: the directory into which GSE record files are to be downloaded
+  -o FILE              :: file into which the selected GSE record identifiers are to be written<br>
+  -h  | --help         :: this help<br>
+  -k  | --keep         :: keep temporary files<br>
+  -q  | --quiet        :: passed to wget<br>
+  -nv | --no-verbose   :: passed to wget<br>
+  -v  | --verbose      :: verbose mode<br>
+  --include FILE       :: file of GSE record ids to include, one per line (lines beginning with # are ignored)<br>
+  --exclude FILE       :: file of GSE record ids to exclude, one per line<br>
+  --download DIRECTORY :: the directory into which GSE record files are to be downloaded<br>
 
-Criteria:
+Criteria:<br>
 
-  --by-array           :: equivalent to: --series-type "Expression profiling by array"
-  --organism ORGANISM  :: taxonomic term (see below); default is Saccharomyces+cerevisiae
-  --since ID           :: if ID is an integer, then ignore GSE records with GSE accession  
-                          numbers less than or equal to ID; similarly if ID is a GSE record
-                          identifier (see example below)
-  --since YEAR/ | YEAR/MO :: ignore GSE records with a publication date earlier than the specified
-                          year (or year and month); YEAR should be a four-digit year,
-                          and MO should be a two-digit month (see example below).
-  --series-type TYPE   :: retain only those GSE records of the specified series type (see below)
-  --series-types FILE  :: retain only those GSE records with a series type equal to one of the
-                          types in the file FILE (one TYPE per line)
-  --minimum N          :: minimum number of samples (Series_sample_ids)
+  --by-array           :: equivalent to: --series-type "Expression profiling by array"<br>
+  --organism ORGANISM  :: taxonomic term (see below); default is Saccharomyces+cerevisiae<br>
+  --since ID           :: if ID is an integer, then ignore GSE records with GSE accession<br>  
+                          numbers less than or equal to ID; similarly if ID is a GSE record<br>
+                          identifier (see example below)<br>
+  --since YEAR/ | YEAR/MO :: ignore GSE records with a publication date earlier than the specified<br>
+                          year (or year and month); YEAR should be a four-digit year,<br>
+                          and MO should be a two-digit month (see example below).<br>
+  --series-type TYPE   :: retain only those GSE records of the specified series type (see below)<br>
+  --series-types FILE  :: retain only those GSE records with a series type equal to one of the<br>
+                          types in the file FILE (one TYPE per line)<br>
+  --minimum N          :: minimum number of samples (Series_sample_ids)<br>
+<br>
+Notes:<br>
 
-Notes:
-
-    ORGANISM may in principle be any NCBI taxonomic term (http://www.ncbi.nlm.nih.gov/Taxonomy) but not all such terms have associated GSE data; if ORGANISM is specified with a leading or trailing "*" it will be interpreted as a wildcard character.
+    ORGANISM may in principle be any NCBI taxonomic term (http://www.ncbi.nlm.nih.gov/Taxonomy) but not all such terms have associated GSE data; if ORGANISM is specified with a leading or trailing "*" it will be interpreted as a wildcard character.<br>
     Only one of --include and --exclude may be specified.
     If "--include FILE" is specified then "--download DIRECTORY" should also be specified.
     "--since GSEn" will be interpreted as "--since n"
