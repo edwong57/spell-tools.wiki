@@ -140,6 +140,15 @@ One likely point of failure is the initial step in the pipeline: SeriesFamilyPar
     run the interactive script seriesFamilyParser.rb to create the PCL file; and then
     run createInfoFile to create the .info file from the .soft and .pcl files. 
 
+Another issue might be the gene names fail to map in the final.pcl file. In this case, check the sce.map file. The columns may need to be reversed -- spot # should be in column 1 and gene name should be in column 2
+This awk command can be used: awk '{ t=$1; $1=$2; $2=t; print }' filename > output_filename
+> awk '{ t=$1; $1=$2; $2=t; print }' sce.map > sce-swap.map
+Then, replace the original sce.map file with the new one: 
+> mv sce.map > sce-original.map
+> mv sce-swap.map > sce.map
+
+Then rerun the scripts.
+
 Other points of possible failure involve memory allocation issues. Some scripts allow the java "-Xmx" flag to be set.
 See also
 
